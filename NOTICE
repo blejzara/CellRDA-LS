@@ -1,0 +1,4 @@
+This repository includes third-party components:
+
+ • cJSON — Copyright (c) 2009–2024 Dave Gamble and cJSON contributors
+   License: MIT (see third_party/cJSON/LICENSE)

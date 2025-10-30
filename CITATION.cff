@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CellRDA-LS: mechanochemical cell motility simulations"
+type: software
+authors:
+  - family-names: "Ivšić"
+    given-names: "Blaž"
+#  orcid: "https://orcid.org/0009-0001-3996-2413"
+affiliations:
+  - name: "Division of Physical Chemistry, Ruđer Bošković Institute, Zagreb"
+repository-code: "https://github.com/puls-group/<repo>" # SET
+license: "MIT"
+version: "v1.0.0"
+date-released: "2025-10-30"
+preferred-citation:
+  type: article
+  title: "Diversity in emergent cell locomotion from the coupling cytosolic and cortical Marangoni flows with reaction–diffusion dynamics"
+  authors:
+    - family-names: "Ivšić"
+      given-names: "Blaž"
+  year: 2025
+  doi: "<paper DOI or preprint DOI>" # SET

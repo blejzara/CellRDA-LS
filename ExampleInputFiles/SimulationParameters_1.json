@@ -1,0 +1,236 @@
+{
+  "FileParameters": {
+    "InitialFile": {
+      "name": "InitialConditionsFile",
+      "type": "string",
+      "value": "InitialConditions_1.nc",
+      "description": "Name of the file in which original initial conditions were stored"
+    },
+    "SaveFile": {
+      "name": "SaveFileName",
+      "type": "string",
+      "value": "Solution_1.nc",
+      "description": "Name of the file that will store simulation results"
+    },
+    "TracerFolder": {
+      "name": "TracerFolderName",
+      "type": "string",
+      "value": "Tracers_1.nc",
+      "description": "Name of the folder Tracer files will be stored in."
+    },
+    "TracerPrefix": {
+      "name": "TracerPrefix",
+      "type": "string",
+      "value": "Sim_1_",
+      "description": "Prefix for tracer files"
+    }
+  },
+  "SimulationParameters": {
+    "Seed": {
+      "name": "RandomSeed",
+      "type": "int",
+      "value": 0,
+      "description": "Seed for generation of random initial positions of tracers"
+    },
+    "Cluster": {
+      "name": "Cluster",
+      "type": "int",
+      "value": 0,
+      "description": "Is simulation set up for cluster or not. Value of 1 inicates running on cluster, and value of zero inicates simulation on personal computer"
+    },
+    "NumberOfTracersBulk": {
+      "name": "nTracerB",
+      "type": "int",
+      "value": 0,
+      "description": "Number of tracer particles inside the cell"
+    },
+    "NumberOfTracersOut": {
+      "name": "nTracerO",
+      "type": "int",
+      "value": 0,
+      "description": "Number of tracer particles outside the cell"
+    },
+    "NumberOfSaveCycles": {
+      "name": "NumberOfSaveCycles",
+      "type": "int",
+      "value": 1000,
+      "description": "Number of times simulation results will be saved during simulation"
+    },
+    "NumberOfDoubleStep": {
+      "name": "NumberOfDoubleStep",
+      "type": "int",
+      "value": 10000,
+      "description": "Number of time steps between saving results"
+    },
+    "NumberOfPointsX": {
+      "name": "I",
+      "type": "size_t",
+      "value": 235,
+      "description": "Number of point in the grid (x-axis)"
+    },
+    "NumberOfPointsY": {
+      "name": "J",
+      "type": "size_t",
+      "value": 235,
+      "description": "Number of point in the grid (y-axis)"
+    },
+    "GridSpacingX": {
+      "name": "dx",
+      "type": "double",
+      "value": 0.11965811965811968,
+      "description": "Distance between grid points (x-axis)"
+    },
+    "GridSpacingY": {
+      "name": "dy",
+      "type": "double",
+      "value": 0.11965811965811968,
+      "description": "Distance between grid points (y-axis)"
+    },
+    "TimeStepSpacing": {
+      "name": "dt",
+      "type": "double",
+      "value": 5E-5,
+      "description": "Time increment between two simulation steps"
+    },
+    "CutOff": {
+      "name": "CO",
+      "type": "double",
+      "value": 0.001,
+      "description": "CutOff value for computation of GradPhi, nX, nY, K and potential"
+    },
+    "PotentialCutOffBulk": {
+      "name": "vBB",
+      "type": "double",
+      "value": 6.9109106719235118,
+      "description": "Saturation value for the bulk potential"
+    },
+    "PotentialCutOffSurface": {
+      "name": "vBS",
+      "type": "double",
+      "value": 7.1317544747625981,
+      "description": "Saturation value for the surface potential"
+    },
+    "MaxIterations": {
+      "name": "MaxIter",
+      "type": "int",
+      "value": 60000,
+      "description": "Maximum number of iterations for calculating pressure"
+    },
+    "PressTol": {
+      "name": "PTol",
+      "type": "double",
+      "value": 1E-5,
+      "description": "Tolerance for stoping iterative pressure calculation"
+    },
+    "Omega": {
+      "name": "Omega",
+      "type": "double",
+      "value": 1,
+      "description": "Starting angular velocity (clockwise)"
+    }
+  },
+  "ModelParameters": {
+    "Epsilon": {
+      "name": "eps",
+      "type": "double",
+      "value": 1.2,
+      "description": "Epsilon: Length scale for membrane width"
+    },
+    "Viscosity": {
+      "name": "nu",
+      "type": "double",
+      "value": 1,
+      "description": "Viscosity of the fluid"
+    },
+    "Gamma": {
+      "name": "cG",
+      "type": "double",
+      "value": 0,
+      "description": "Constant Gamma: Rate of Level-Set correction"
+    },
+    "SurfaceTension": {
+      "name": "Si0",
+      "type": "double",
+      "value": 5,
+      "description": "Base level surface tension"
+    },
+    "SurfaceTensionCoefficient": {
+      "name": "kSi",
+      "type": "double",
+      "value": -0.02,
+      "description": "Rate of change of surface tension with cocnentration of Rac1T"
+    },
+    "SubstrateForceCoefficient": {
+      "name": "kC",
+      "type": "double",
+      "value": 0.02,
+      "description": "Coefficient for force due to interaction with the substrate"
+    },
+    "MyosinForceCoefficient": {
+      "name": "kM",
+      "type": "double",
+      "value": 0,
+      "description": "Coefficient for force due to Myosin contractility"
+    },
+    "Dissipation": {
+      "name": "Beta",
+      "type": "double",
+      "value": 1,
+      "description": "Disipation coefficient"
+    },
+    "AreaConstraint": {
+      "name": "Alpha",
+      "type": "double",
+      "value": 0.01,
+      "description": "Area constraint coefficient"
+    },
+    "Diffusion": {
+      "name": "DiffusionConst",
+      "type": "double",
+      "value": [
+        34,
+        0.3,
+        8,
+        0.1
+      ],
+      "description": "Diffusion coefficients (in order) Rac1D, Rac1T, GAP, Rac1T-GAP complex"
+    },
+    "Reactions": {
+      "name": "ReactionConst",
+      "type": "double",
+      "value": [
+        0.19000158558484312,
+        4.5000450006375017,
+        0.15000000000625011,
+        0.02700027000382501,
+        0.0045000450006375016
+      ],
+      "description": "Reaction constants"
+    },
+    "Rac1Max": {
+      "name": "R_Max",
+      "type": "double",
+      "value": 200,
+      "description": "Maximum number of binding spaces for Rac1T in terms of concentration (per membrane length)"
+    },
+    "Rad": {
+      "name": "R",
+      "type": "double",
+      "value": 6.21,
+      "description": "Initial cell Radius"
+    },
+    "ProteinNumber": {
+      "name": "ProteinNumber",
+      "type": "double",
+      "value": [
+        1469.0161226426521,
+        36.856926110176332,
+        1367.8286121203823,
+        1163.1348746543511,
+        3999.9796094173853,
+        1199.9918007645274
+      ],
+      "description": "Initial number of proteins (in order) Rac1D-bulk, GAP-bulk, Rac1T-surface, Rac1T-GAP-surface, Total Rac1, Total GAP"
+    }
+  }
+}
